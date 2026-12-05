@@ -1,7 +1,6 @@
 # 💫 About Me:
-Studied Computer Science for 2 years at the HHU in Düsseldorf.
 
-Currently studying @HWR Berlin and working @Alstom as a tester.
+Currently finishing my B.Sc @HWR Berlin and working @Alstom as a Software Developer.
 
 
 ## 🌐 Socials:
